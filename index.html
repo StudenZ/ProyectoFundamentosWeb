@@ -4,174 +4,56 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DarkKitchen | Inicio</title>
-    <style>
-        /* Estilos generales (Practica de selectores, colores y tipografía) */
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #121212; /* Fondo oscuro */
-            color: #ffffff; /* Texto claro */
-            margin: 0;
-            padding: 0;
-        }
-
-        /* Estilos del Header y Navegación */
-        header {
-            background-color: #1e1e1e;
-            padding: 15px 30px;
-            border-bottom: 3px solid #ff6200; /* Acento naranja */
-            display: flex; /* Practica de flexbox básica si se permite, o se puede usar alineación normal */
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .logo {
-            font-size: 24px;
-            font-weight: bold;
-            color: #ff6200;
-        }
-
-        nav ul {
-            list-style-type: none;
-            margin: 0;
-            padding: 0;
-        }
-
-        nav ul li {
-            display: inline;
-            margin-left: 20px;
-        }
-
-        nav ul li a {
-            color: #ffffff;
-            text-decoration: none;
-            font-size: 16px;
-            transition: color 0.3s;
-        }
-
-        nav ul li a:hover {
-            color: #ff6200;
-        }
-
-        /* Estilos del contenido principal (Main) */
-        main {
-            padding: 40px;
-            text-align: center;
-        }
-
-        .hero {
-            background-color: #1e1e1e;
-            padding: 50px;
-            border-radius: 10px;
-            margin-bottom: 40px;
-        }
-
-        .hero h1 {
-            color: #ff6200;
-            font-size: 3em;
-            margin-bottom: 10px;
-        }
-
-        .hero p {
-            font-size: 1.2em;
-            color: #cccccc;
-        }
-
-        /* Botón con estilos en línea (para practicar la combinación) */
-        .btn {
-            display: inline-block;
-            background-color: #ff6200;
-            color: white;
-            padding: 15px 30px;
-            text-decoration: none;
-            border-radius: 5px;
-            font-weight: bold;
-            margin-top: 20px;
-        }
-        
-        .btn:hover {
-            background-color: #e55800;
-        }
-
-        /* Estilos de secciones */
-        .destacados {
-            display: flex;
-            justify-content: space-around;
-            flex-wrap: wrap;
-        }
-
-        article.dish {
-            background-color: #2a2a2a;
-            border: 1px solid #333;
-            border-radius: 8px;
-            padding: 20px;
-            width: 30%;
-            margin-bottom: 20px;
-        }
-
-        article.dish h3 {
-            color: #ff6200;
-        }
-
-        /* Footer */
-        footer {
-            background-color: #1e1e1e;
-            text-align: center;
-            padding: 20px;
-            border-top: 1px solid #333;
-            margin-top: 40px;
-        }
-    </style>
 </head>
-<body>
+<body style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #121212; color: #ffffff; margin: 0; padding: 0;">
 
     <!-- Cabecera de la página -->
-    <header>
-        <div class="logo">DarkKitchen 🍔</div>
+    <header style="background-color: #1e1e1e; padding: 15px 30px; border-bottom: 3px solid #ff6200; display: flex; justify-content: space-between; align-items: center;">
+        <div style="font-size: 24px; font-weight: bold; color: #ff6200;">DarkKitchen 🍔</div>
         <!-- Navegación y Rutas Relativas -->
         <nav>
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="pages/menu.html">Menú</a></li>
-                <li><a href="pages/contacto.html">Pedir Ahora</a></li>
-                <li><a href="pages/login.html" style="color: #ff6200; border: 1px solid #ff6200; padding: 5px 10px; border-radius: 5px;">Iniciar Sesión</a></li>
+            <ul style="list-style-type: none; margin: 0; padding: 0;">
+                <li style="display: inline; margin-left: 20px;"><a href="index.html" style="color: #ff6200; font-weight: bold; text-decoration: none; font-size: 16px;">Inicio</a></li>
+                <li style="display: inline; margin-left: 20px;"><a href="pages/menu.html" style="color: #ffffff; text-decoration: none; font-size: 16px;">Menú</a></li>
+                <li style="display: inline; margin-left: 20px;"><a href="pages/contacto.html" style="color: #ffffff; text-decoration: none; font-size: 16px;">Pedir Ahora</a></li>
+                <li style="display: inline; margin-left: 20px;"><a href="pages/login.html" style="color: #ff6200; border: 1px solid #ff6200; padding: 5px 10px; border-radius: 5px; text-decoration: none; font-size: 16px;">Iniciar Sesión</a></li>
             </ul>
         </nav>
     </header>
 
     <!-- Contenido Principal -->
-    <main>
+    <main style="padding: 40px; text-align: center;">
         <!-- Sección Principal (Hero) -->
-        <section class="hero">
-            <h1>Sabor Oculto, Entrega Directa</h1>
-            <p>Las mejores hamburguesas artesanales de la ciudad, directamente a tu puerta. Sin esperas en mesas, solo calidad.</p>
-            <a href="pages/menu.html" class="btn">Ver Menú Completo</a>
+        <section style="background-color: #1e1e1e; padding: 50px; border-radius: 10px; margin-bottom: 40px;">
+            <h1 style="color: #ff6200; font-size: 3em; margin-bottom: 10px;">Sabor Oculto, Entrega Directa</h1>
+            <p style="font-size: 1.2em; color: #cccccc;">Las mejores hamburguesas artesanales de la ciudad, directamente a tu puerta. Sin esperas en mesas, solo calidad.</p>
+            <a href="pages/menu.html" style="display: inline-block; background-color: #ff6200; color: white; padding: 15px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; margin-top: 20px;">Ver Menú Completo</a>
         </section>
 
         <!-- Otra sección usando etiquetas semánticas -->
         <section>
             <h2>Nuestros Favoritos</h2>
-            <div class="destacados">
+            <div style="display: flex; justify-content: space-around; flex-wrap: wrap;">
                 <!-- Artículo 1 -->
-                <article class="dish">
-                    <!-- Uso de atributos src y alt para imágenes -->
+                <article style="background-color: #2a2a2a; border: 1px solid #333; border-radius: 8px; padding: 20px; width: 30%; margin-bottom: 20px; box-sizing: border-box;">
                     <img src="img/burger1.jpg" alt="Hamburguesa Clásica con Queso" style="width: 100%; border-radius: 5px; height: 150px; object-fit: cover; background-color: #444;">
-                    <h3>Classic Smash</h3>
+                    <h3 style="color: #ff6200;">Classic Smash</h3>
                     <p>Doble carne smash, doble queso cheddar, cebolla caramelizada y nuestra salsa secreta.</p>
                     <p style="font-weight: bold; color: #ff6200;">$150.00</p>
                 </article>
                 
                 <!-- Artículo 2 -->
-                <article class="dish">
+                <article style="background-color: #2a2a2a; border: 1px solid #333; border-radius: 8px; padding: 20px; width: 30%; margin-bottom: 20px; box-sizing: border-box;">
                     <img src="img/burger2.jpg" alt="Hamburguesa BBQ Bacon" style="width: 100%; border-radius: 5px; height: 150px; object-fit: cover; background-color: #444;">
-                    <h3>Bacon BBQ</h3>
+                    <h3 style="color: #ff6200;">Bacon BBQ</h3>
                     <p>Carne de res, tocino crujiente, aros de cebolla y salsa BBQ artesanal.</p>
                     <p style="font-weight: bold; color: #ff6200;">$180.00</p>
                 </article>
 
                 <!-- Artículo 3 -->
-                <article class="dish">
+                <article style="background-color: #2a2a2a; border: 1px solid #333; border-radius: 8px; padding: 20px; width: 30%; margin-bottom: 20px; box-sizing: border-box;">
                     <img src="img/fries.jpg" alt="Papas Fritas Especiales" style="width: 100%; border-radius: 5px; height: 150px; object-fit: cover; background-color: #444;">
-                    <h3>Dark Fries</h3>
+                    <h3 style="color: #ff6200;">Dark Fries</h3>
                     <p>Papas a la francesa bañadas en queso fundido, trozos de tocino y jalapeños.</p>
                     <p style="font-weight: bold; color: #ff6200;">$80.00</p>
                 </article>
@@ -180,9 +62,9 @@
     </main>
 
     <!-- Pie de página -->
-    <footer>
-        <p>&copy; 2026 DarkKitchen. Todos los derechos reservados.</p>
-        <p>Proyecto Práctico de Desarrollo Web</p>
+    <footer style="background-color: #1e1e1e; text-align: center; padding: 20px; border-top: 1px solid #333; margin-top: 40px;">
+        <p style="margin: 5px 0;">&copy; 2026 DarkKitchen. Todos los derechos reservados.</p>
+        <p style="margin: 5px 0; color: #888;">Proyecto Práctico de Desarrollo Web</p>
     </footer>
 
 </body>
